@@ -19,12 +19,9 @@ Managing many Linux machines and network devices by hand is slow and error-prone
  
 | File | Description |
 | --- | --- |
-| `Ansible_AI_Agents_Presentation.pptx` | Persian version, editable PowerPoint (right-to-left layout) |
-| `Ansible_AI_Agents_Presentation.pdf` | Persian version, PDF |
-| `Ansible_AI_Agents_Presentation_EN.pptx` | English version, editable PowerPoint |
-| `Ansible_AI_Agents_Presentation_EN.pdf` | English version, PDF |
+| `AnsibleIntegrationWithAIAgents_Presentation.pdf` | PDF |
  
-Each deck has 20 slides: 18 content slides, a references slide, and a closing slide. The website and email on the first and last slides are clickable.
+Has 20 slides: 18 content slides, a references slide, and a closing slide.
  
 ## Slide outline
  
