@@ -78,10 +78,6 @@ The design assumes the AI agent can only run **pre-approved playbooks**, never a
 3. Red Hat, "AI Insights with Actionable Automation Accelerate the Journey to Autonomous Networks."
 4. Spacelift, "Configuration Management with Ansible," DEV Community: <https://dev.to/spacelift/configuration-management-with-ansible-1f94>
 5. Ansible Community Documentation: <https://docs.ansible.com>
-## Notes on viewing
- 
-- Open the `.pptx` files in PowerPoint (or a compatible editor) for the intended look. The PDFs were exported with LibreOffice, so fonts and spacing can differ slightly.
-- The Persian deck is laid out right-to-left; the English deck is mirrored to left-to-right.
 ## Contact
  
 **AydınKh** · [aydinkh.ir](https://aydinkh.ir) · [mail@aydinkh.ir](mailto:mail@aydinkh.ir)
