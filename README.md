@@ -21,7 +21,7 @@ Managing many Linux machines and network devices by hand is slow and error-prone
 | --- | --- |
 | `AnsibleIntegrationWithAIAgents_Presentation.pdf` | PDF |
  
-Has 20 slides: 18 content slides, a references slide, and a closing slide.
+Has 20 slides: 18 content slides, a references slide, and a closing slide.\
  [📄 Presentation slides (PDF)](AnsibleIntegrationWithAIAgents_Presentation.pdf)
 ## Slide outline
  
